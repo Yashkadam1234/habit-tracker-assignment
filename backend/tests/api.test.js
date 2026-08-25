@@ -12,9 +12,19 @@ const request = require('supertest');
 const app = require('../src/server');
 
 afterAll(() => {
+  try {
+    require('../src/db').close();
+  } catch {
+    // ignore — db may already be closed
+  }
+
   for (const suffix of ['', '-wal', '-shm']) {
     const p = tmpDbPath + suffix;
-    if (fs.existsSync(p)) fs.unlinkSync(p);
+    try {
+      if (fs.existsSync(p)) fs.unlinkSync(p);
+    } catch {
+      // best-effort cleanup, safe to ignore
+    }
   }
 });
 

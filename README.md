@@ -209,3 +209,9 @@ rejection, backfill-recomputes-streak, and cross-user ownership checks
   `currentStreak` / `longestStreak` / `checkedInToday` exactly as the API
   returns them — the "check in" button disables itself based on
   `checkedInToday` from the server, not client-side date math.
+
+ 
+ # #   S u b m i s s i o n   n o t e s 
+ 
+ S u b m i t t e d   a s   a   P R   f r o m   \  e a t u r e / h a b i t - t r a c k e r \   i n t o   \ m a i n \   p e r   t h e   a s s i g n m e n t   i n s t r u c t i o n s .  
+ 
